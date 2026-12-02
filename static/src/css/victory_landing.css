@@ -1,0 +1,54 @@
+.ks-victory-wrap .ks-hero-section {
+    background: linear-gradient(135deg, #0b1d3a 0%, #16325c 60%, #1e4276 100%) !important;
+    border-bottom: 4px solid #d4af37 !important;
+    color: #ffffff !important;
+}
+
+.ks-victory-wrap .ks-gold-badge {
+    background-color: #d4af37 !important;
+    color: #0b1d3a !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+}
+
+.ks-victory-wrap .ks-item-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 10px !important;
+    overflow: hidden;
+    background-color: #ffffff !important;
+}
+
+.ks-victory-wrap .ks-item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.ks-victory-wrap .ks-item-img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    background-color: #eef1f5 !important;
+    display: block !important;
+}
+
+.ks-victory-wrap .ks-floating-wa {
+    position: fixed !important;
+    bottom: 22px !important;
+    right: 22px !important;
+    width: 58px !important;
+    height: 58px !important;
+    border-radius: 50% !important;
+    background-color: #25d366 !important;
+    color: #ffffff !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 30px !important;
+    z-index: 1050 !important;
+    text-decoration: none !important;
+}
+
+.ks-victory-wrap .ks-floating-wa:hover {
+    background-color: #1ebe5d !important;
+    color: #ffffff !important;
+}

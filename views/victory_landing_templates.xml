@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="victory_day_page" name="Victory Day Police Ceremonial Gear">
+        <t t-call="website.layout">
+            <t t-set="title">Victory Day Ceremonial Uniform &amp; Accoutrements | Khan Store</t>
+
+            <t t-set="head">
+                <link rel="stylesheet" href="/ks_pages/static/src/css/victory_landing.css"/>
+            </t>
+
+            <div id="wrap" class="ks-victory-wrap">
+                <section class="ks-hero-section text-white py-5">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-8">
+                                <span class="badge ks-gold-badge mb-3 px-3 py-2">
+                                    বিজয় দিবস উদযাপনের প্রস্তুতি
+                                </span>
+                                <h1 class="display-5 fw-bold mb-3">
+                                    সাগতম খান স্টোর
+                                </h1>
+                                <p class="lead mb-4 text-light opacity-90">
+                                    আসন্ন <strong>বিজয় দিবস উদযাপন </strong> রাষ্ট্রীয় অনুষ্ঠান ও প্যারেডের আগেই আপনার সেরিমোনিয়াল ড্রেস <strong>রিবন, মেডেল, নাম ফলক, ঈগলেট ,টাই</strong> সহ ইউনিফর্মের অন্যান্য সামগ্রী আপডেট ও ঠিকঠাক আছে কি না, তা অনুগ্রহ করে একটু যাচাই করে নেবেন।
+                                </p>
+                                <div class="d-flex flex-wrap gap-3">
+                                    <a href="#ceremonial-items" class="btn btn-outline-light btn-lg px-4">
+                                        Inspect Ceremonial Items
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 mt-4 mt-lg-0">
+                                <div class="card bg-dark bg-opacity-50 border-warning border-opacity-50 text-white p-4 rounded-3">
+                                    <h5 class="text-warning fw-bold mb-3">
+                                        <i class="fa fa-check-circle me-2"/> অনুষ্ঠান-পূর্ব চেকলিস্ট
+                                    </h5>
+                                    <ul class="list-unstyled mb-0 small lh-lg">
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> সার্ভিস রিবন </li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> মেডেল ও মিনিয়েচার মেডেল</li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> পীকড ক্যাপ</li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> র‍্যাংক ব্যাজ ও ডিভ সাইন </li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> মেটালিক নাম ফলক</li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> সাদা শার্ট ও টাই </li>
+                                        <li><i class="fa fa-angle-right text-warning me-2"/> অন্যান্য আনুষাঙ্গীক সামগ্রী</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="ceremonial-items" class="py-5 bg-light">
+                    <div class="container">
+                        <div class="text-center mb-5">
+                            <h2 class="fw-bold text-dark">সেরেমনিয়াল পোশাকের সরঞ্জামাদী</h2>
+                            <p class="text-muted">সরাসরি হোয়াটসঅ্যাপ (WhatsApp) অনুরোধ পাঠাতে নিচের যেকোনো আইটেমে ট্যাপ করুন অথবা আপনার অর্ডারের তালিকা তৈরি করতে একাধিক আইটেম নির্বাচন করুন।</p>
+                        </div>
+
+                        <div class="row g-4">
+                            <t t-foreach="default_items" t-as="item">
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 border-0 shadow-sm ks-item-card">
+                                        <div class="position-relative">
+                                            <img t-att-src="item['image_url']"
+                                                 t-att-alt="item['title']"
+                                                 class="card-img-top ks-item-img"
+                                                 loading="lazy"/>
+                                            <span class="badge bg-primary position-absolute top-0 end-0 m-2">
+                                                <t t-esc="item['badge']"/>
+                                            </span>
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title fw-bold text-dark">
+                                                <t t-esc="item['title']"/>
+                                            </h5>
+                                            <p class="card-text text-muted small flex-grow-1">
+                                                <t t-esc="item['subtitle']"/>
+                                            </p>
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input ks-item-checkbox"
+                                                       type="checkbox"
+                                                       t-att-value="item['title']"
+                                                       t-att-id="'chk_' + item['code']"/>
+                                                <label class="form-check-label small fw-semibold"
+                                                       t-att-for="'chk_' + item['code']">
+                                                    Select for Quick List
+                                                </label>
+                                            </div>
+                                            <a t-att-href="item['whatsapp_url']"
+                                               target="_blank" rel="noopener"
+                                               class="btn btn-success w-100 fw-semibold">
+                                                <i class="fa fa-whatsapp me-1"/> Inquire on WhatsApp
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </t>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-5 bg-white border-top">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card shadow-sm border-0 p-4 p-md-5 bg-light">
+                                    <h3 class="fw-bold text-center mb-2">বিস্তারিত জানাতে মেসেজ দিন</h3>
+                                    <p class="text-muted text-center mb-4">
+                                        উপরের আইটেমগুলোতে টিক দিন অথবা নিচে আপনার পদমর্যাদা, নাম ও পোস্টিংয়ের জেলা উল্লেখ করুন, যাতে একটি সুবিন্যস্ত বার্তা সরাসরি 'খান স্টোর' (Khan Store)-এর কাছে পাঠানো যায়।
+                                    </p>
+                                    <form id="ks_whatsapp_form" t-att-data-wa-number="whatsapp_number">
+                                        <div class="row g-3">
+                                            <div class="col-md-6">
+                                                <label class="form-label fw-semibold">নাম </label>
+                                                <input type="text" id="ks_officer_name" class="form-control"
+                                                       placeholder="e.g., Md. Abdur Razzak"/>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label fw-semibold">বিপি নম্বর </label>
+                                                <input type="text" id="ks_officer_bp" class="form-control"
+                                                       placeholder="e.g., ৮৮১২০০০০০০"/>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label fw-semibold">র‍্যাংক </label>
+                                                <input type="text" id="ks_officer_rank" class="form-control"
+                                                       placeholder="e.g., SP"/>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label fw-semibold">Unit / District</label>
+                                                <input type="text" id="ks_officer_unit" class="form-control"
+                                                       placeholder="e.g., DMP Dhaka / District Police"/>
+                                            </div>
+                                            <div class="col-12">
+                                                <label class="form-label fw-semibold">Required Ribbons / Medals / Notes</label>
+                                                <textarea id="ks_custom_notes" class="form-control" rows="3"
+                                                          placeholder="Write ribbon names, medal set quantity, or urgent delivery date..."></textarea>
+                                            </div>
+                                            <div class="col-12 text-center mt-4">
+                                                <button type="submit" class="btn btn-success btn-lg px-5 fw-bold">
+                                                    <i class="fa fa-whatsapp me-2"/> হোয়াটস এপে মেসেজ পাঠান
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <a t-att-href="general_whatsapp_url" target="_blank" rel="noopener"
+                   class="ks-floating-wa shadow-lg" aria-label="Chat on WhatsApp">
+                    <i class="fa fa-whatsapp"/>
+                </a>
+            </div>
+        </t>
+    </template>
+</odoo>
