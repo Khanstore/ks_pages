@@ -135,7 +135,7 @@
                                                           placeholder="Write ribbon names, medal set quantity, or urgent delivery date..."></textarea>
                                             </div>
                                             <div class="col-12 text-center mt-4">
-                                                <button type="submit" class="btn btn-success btn-lg px-5 fw-bold">
+                                                <button type="button" id="ks_send_whatsapp_btn" class="btn btn-success btn-lg px-5 fw-bold">
                                                     <i class="fa fa-whatsapp me-2"/> হোয়াটস এপে মেসেজ পাঠান
                                                 </button>
                                             </div>
@@ -147,9 +147,10 @@
                     </div>
                 </section>
 
-                <a t-att-href="general_whatsapp_url" target="_blank" rel="noopener"
-                   class="ks-floating-wa shadow-lg" aria-label="Chat on WhatsApp">
-                    <i class="fa fa-whatsapp"/>
+                <a t-att-href="general_whatsapp_url" target="_blank" rel="noopener noreferrer"
+                   class="ks-floating-wa shadow-lg" aria-label="Chat on WhatsApp"
+                   style="position:fixed;bottom:22px;right:22px;width:58px;height:58px;border-radius:50%;background-color:#25d366;color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:30px;z-index:2147483647;text-decoration:none;cursor:pointer;">
+                    <i class="fa fa-whatsapp" style="pointer-events:none;"/>
                 </a>
             </div>
         </t>
